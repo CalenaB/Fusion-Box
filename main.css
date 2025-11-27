@@ -1,0 +1,75 @@
+body {
+    font-family: "Asap Condensed", sans-serif;
+}
+
+h1 {
+    font-weight: 800;
+}
+
+p {
+    font-weight: 400;
+}
+
+.navbar {
+    background-color: #424242;
+}
+
+#heading .nav .nav-link.active {
+    background-color: #F5F5F5;
+    color: #424242;
+}
+
+#heading .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover {
+    color: #F5F5F5;
+}
+
+.navbar-toggler {
+    background-color:#F5F5F5;
+}
+
+.carousel-item img {
+    margin: 0 170px;
+}
+
+.section-title {
+    font-family: "Asimovian", sans-serif;
+}
+
+#about, #menu {
+    background-color: #F5F5F5;
+}
+
+.text-colored {
+    color: rgb(163, 12, 12);
+}
+
+.nav-menu .nav-link.active,
+#contact button {
+    background-color: #424242;
+    color: #F5F5F5;
+}
+
+.nav-menu .nav-link.active:hover {
+    color: rgb(202, 75, 75);
+}
+
+.nav-menu .nav-link:hover {
+    color: #424242;
+}
+
+.social-links li {
+    list-style: none;
+    display: inline; 
+}
+
+.social-links a {
+    text-decoration: none;
+}
+
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
